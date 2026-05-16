@@ -1,0 +1,16 @@
+{
+  "_comment": "Append this hooks block into your ~/.claude/settings.json. If you already have a hooks block, merge by hand.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.claude/hooks/plan_to_html.py"
+          }
+        ]
+      }
+    ]
+  }
+}
